@@ -10,6 +10,14 @@
 
 A one-page A4 resume for primary and secondary school teachers in Ireland, the United Kingdom and Canada. A friendly rounded sans sets off a teaching profile with subjects, year groups and three plain result facts, and each school carries a classroom in numbers line (class size, grade gain, clubs). One warm brick-red chalk accent with a dashed chalk line under each heading, no photo, easy for applicant tracking systems and clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume for primary and secondary school teachers in Ireland, the United Kingdom and Canada.
+
+## Keywords
+
+Chalkline resume template, Chalkline resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
