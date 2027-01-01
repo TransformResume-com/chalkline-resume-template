@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/chalkline-resume-template?ref=github)
 
-![Chalkline Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28b04-6e6b-7539-9898-48c13d2629ad/1797657266985.webp)
+![Chalkline Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28b04-6e6b-7539-9898-48c13d2629ad/1798793498270.webp)
 
 [Download the sample PDF](chalkline-resume-template.pdf)
 
